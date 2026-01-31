@@ -1,0 +1,460 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		092C8177F84141A64E9EF727 /* RecipeServices.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCBE6A30E4A4ECCAA155E640 /* RecipeServices.swift */; };
+		0EA9DDDF60881AC98A3756CB /* AppStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C699D58E6590888C58934D3 /* AppStore.swift */; };
+		24B4BB90DB3B33C287C936A1 /* AppStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C699D58E6590888C58934D3 /* AppStore.swift */; };
+		29BD38724A48DDDBF56ECB44 /* ParsingService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D9076FF5443321A2D3F792B /* ParsingService.swift */; };
+		2BA79A94DA0F05FC91DB911B /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 31804F54485AF20BED4DA000 /* DashboardView.swift */; };
+		2EE36BE9A44C7C61B40B55FB /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09F021A8BBEC663BEDBBA310 /* ContentView.swift */; };
+		37857A4307F2A5D5C161DF6E /* OCRService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D64083B036479E01ED2845C /* OCRService.swift */; };
+		3AFB6BFF891979E42EF4BCB1 /* SubstitutionStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09A69259D6B67A57AD29B8A1 /* SubstitutionStore.swift */; };
+		5AF73D8D57A29765D4ECFDA7 /* ChemistryEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = F36A492EFBDC73ACDAD4F990 /* ChemistryEngine.swift */; };
+		5E167E8047ADAE91EAF2FB7C /* Substitution.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8F21DD25B18FDAA29E305A7 /* Substitution.swift */; };
+		74D428DAF44FB03115687596 /* DataModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A86C6CCAD49170353A740D4 /* DataModels.swift */; };
+		778AF82951E005783CD5FDDF /* SubstitutionDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70880AC12D4A6C716A1CCD4D /* SubstitutionDetailView.swift */; };
+		7D15B4B331C448E11130602D /* SubstitutionStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09A69259D6B67A57AD29B8A1 /* SubstitutionStore.swift */; };
+		833DA815F5080D4F2C28E26F /* KetoSwapsApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = EEDC358A37F83E030294C69F /* KetoSwapsApp.swift */; };
+		83CDDF6C49A02CD4FCDA873F /* Substitution.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8F21DD25B18FDAA29E305A7 /* Substitution.swift */; };
+		90A8160B4D97739B4C8CE93E /* OCRService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D64083B036479E01ED2845C /* OCRService.swift */; };
+		94360194C10ADF2F05532516 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09F021A8BBEC663BEDBBA310 /* ContentView.swift */; };
+		987236CFBB184F363C3F0F38 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 31804F54485AF20BED4DA000 /* DashboardView.swift */; };
+		BC8BD61327B79A6D1B13BF71 /* DataModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A86C6CCAD49170353A740D4 /* DataModels.swift */; };
+		BF6DA840985591188EA5766A /* DesignSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E2662CA3698D6726004CEEE /* DesignSystem.swift */; };
+		C2109949514271C52EE4BC54 /* ParsingService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D9076FF5443321A2D3F792B /* ParsingService.swift */; };
+		E5CBDDA00916EB9964E6AD52 /* ChemistryEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = F36A492EFBDC73ACDAD4F990 /* ChemistryEngine.swift */; };
+		E79D0CC2C608CDC95AFFB626 /* SubstitutionDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70880AC12D4A6C716A1CCD4D /* SubstitutionDetailView.swift */; };
+		EB2FF478D386173892485A6D /* DesignSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E2662CA3698D6726004CEEE /* DesignSystem.swift */; };
+		ECAC45CD007EBC1FB07382DE /* RecipeServices.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCBE6A30E4A4ECCAA155E640 /* RecipeServices.swift */; };
+		FDBF08D7D567461C0733F536 /* KetoSwapsApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = EEDC358A37F83E030294C69F /* KetoSwapsApp.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		040975582ADA512F36CD4F06 /* KetoSwaps.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = KetoSwaps.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		09A69259D6B67A57AD29B8A1 /* SubstitutionStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubstitutionStore.swift; sourceTree = "<group>"; };
+		09F021A8BBEC663BEDBBA310 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		0D64083B036479E01ED2845C /* OCRService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OCRService.swift; sourceTree = "<group>"; };
+		31804F54485AF20BED4DA000 /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		6A86C6CCAD49170353A740D4 /* DataModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataModels.swift; sourceTree = "<group>"; };
+		6D9076FF5443321A2D3F792B /* ParsingService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ParsingService.swift; sourceTree = "<group>"; };
+		6E2662CA3698D6726004CEEE /* DesignSystem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignSystem.swift; sourceTree = "<group>"; };
+		70880AC12D4A6C716A1CCD4D /* SubstitutionDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubstitutionDetailView.swift; sourceTree = "<group>"; };
+		9C699D58E6590888C58934D3 /* AppStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppStore.swift; sourceTree = "<group>"; };
+		CCBE6A30E4A4ECCAA155E640 /* RecipeServices.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecipeServices.swift; sourceTree = "<group>"; };
+		E8F21DD25B18FDAA29E305A7 /* Substitution.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Substitution.swift; sourceTree = "<group>"; };
+		EEDC358A37F83E030294C69F /* KetoSwapsApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KetoSwapsApp.swift; sourceTree = "<group>"; };
+		F36A492EFBDC73ACDAD4F990 /* ChemistryEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChemistryEngine.swift; sourceTree = "<group>"; };
+		F4FD0D6431DF9811202CDC08 /* KetoSwaps.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = KetoSwaps.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		462F04B62779A70F5FA8EF0F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F4FD0D6431DF9811202CDC08 /* KetoSwaps.app */,
+				040975582ADA512F36CD4F06 /* KetoSwaps.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		4F460AA671F6B4E3243B47B9 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				9C699D58E6590888C58934D3 /* AppStore.swift */,
+				F36A492EFBDC73ACDAD4F990 /* ChemistryEngine.swift */,
+				09F021A8BBEC663BEDBBA310 /* ContentView.swift */,
+				31804F54485AF20BED4DA000 /* DashboardView.swift */,
+				6A86C6CCAD49170353A740D4 /* DataModels.swift */,
+				6E2662CA3698D6726004CEEE /* DesignSystem.swift */,
+				EEDC358A37F83E030294C69F /* KetoSwapsApp.swift */,
+				0D64083B036479E01ED2845C /* OCRService.swift */,
+				6D9076FF5443321A2D3F792B /* ParsingService.swift */,
+				CCBE6A30E4A4ECCAA155E640 /* RecipeServices.swift */,
+				E8F21DD25B18FDAA29E305A7 /* Substitution.swift */,
+				70880AC12D4A6C716A1CCD4D /* SubstitutionDetailView.swift */,
+				09A69259D6B67A57AD29B8A1 /* SubstitutionStore.swift */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		C985BBAD53AB9113007B0323 = {
+			isa = PBXGroup;
+			children = (
+				4F460AA671F6B4E3243B47B9 /* Sources */,
+				462F04B62779A70F5FA8EF0F /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		33BF2BD52554BDF4D02C64D7 /* KetoSwaps_iOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2D70DEE6DAFAEE16CBF0D5FC /* Build configuration list for PBXNativeTarget "KetoSwaps_iOS" */;
+			buildPhases = (
+				995D6FE336D0B86472E24CC9 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = KetoSwaps_iOS;
+			packageProductDependencies = (
+			);
+			productName = KetoSwaps_iOS;
+			productReference = F4FD0D6431DF9811202CDC08 /* KetoSwaps.app */;
+			productType = "com.apple.product-type.application";
+		};
+		7757B9A048517312AAC6D979 /* KetoSwaps_macOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4197694C1BEDF5ED3F8034C1 /* Build configuration list for PBXNativeTarget "KetoSwaps_macOS" */;
+			buildPhases = (
+				B57C213F32BA039A20F779D4 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = KetoSwaps_macOS;
+			packageProductDependencies = (
+			);
+			productName = KetoSwaps_macOS;
+			productReference = 040975582ADA512F36CD4F06 /* KetoSwaps.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		6AA16BD913A5CDD06E379763 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					33BF2BD52554BDF4D02C64D7 = {
+						ProvisioningStyle = Manual;
+					};
+					7757B9A048517312AAC6D979 = {
+						ProvisioningStyle = Manual;
+					};
+				};
+			};
+			buildConfigurationList = 9C73922A10E61ABADC1837B8 /* Build configuration list for PBXProject "KetoSwaps" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = C985BBAD53AB9113007B0323;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				33BF2BD52554BDF4D02C64D7 /* KetoSwaps_iOS */,
+				7757B9A048517312AAC6D979 /* KetoSwaps_macOS */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		995D6FE336D0B86472E24CC9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				24B4BB90DB3B33C287C936A1 /* AppStore.swift in Sources */,
+				5AF73D8D57A29765D4ECFDA7 /* ChemistryEngine.swift in Sources */,
+				2EE36BE9A44C7C61B40B55FB /* ContentView.swift in Sources */,
+				987236CFBB184F363C3F0F38 /* DashboardView.swift in Sources */,
+				BC8BD61327B79A6D1B13BF71 /* DataModels.swift in Sources */,
+				BF6DA840985591188EA5766A /* DesignSystem.swift in Sources */,
+				833DA815F5080D4F2C28E26F /* KetoSwapsApp.swift in Sources */,
+				90A8160B4D97739B4C8CE93E /* OCRService.swift in Sources */,
+				C2109949514271C52EE4BC54 /* ParsingService.swift in Sources */,
+				092C8177F84141A64E9EF727 /* RecipeServices.swift in Sources */,
+				5E167E8047ADAE91EAF2FB7C /* Substitution.swift in Sources */,
+				E79D0CC2C608CDC95AFFB626 /* SubstitutionDetailView.swift in Sources */,
+				7D15B4B331C448E11130602D /* SubstitutionStore.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B57C213F32BA039A20F779D4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0EA9DDDF60881AC98A3756CB /* AppStore.swift in Sources */,
+				E5CBDDA00916EB9964E6AD52 /* ChemistryEngine.swift in Sources */,
+				94360194C10ADF2F05532516 /* ContentView.swift in Sources */,
+				2BA79A94DA0F05FC91DB911B /* DashboardView.swift in Sources */,
+				74D428DAF44FB03115687596 /* DataModels.swift in Sources */,
+				EB2FF478D386173892485A6D /* DesignSystem.swift in Sources */,
+				FDBF08D7D567461C0733F536 /* KetoSwapsApp.swift in Sources */,
+				37857A4307F2A5D5C161DF6E /* OCRService.swift in Sources */,
+				29BD38724A48DDDBF56ECB44 /* ParsingService.swift in Sources */,
+				ECAC45CD007EBC1FB07382DE /* RecipeServices.swift in Sources */,
+				83CDDF6C49A02CD4FCDA873F /* Substitution.swift in Sources */,
+				778AF82951E005783CD5FDDF /* SubstitutionDetailView.swift in Sources */,
+				3AFB6BFF891979E42EF4BCB1 /* SubstitutionStore.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		46FB7274542C088B5DECBB1A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				CombinesGlslFiles = NO;
+				"ENABLE_HARDENED_RUNTIME[sdk=macosx*]" = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = Info.plist;
+				INFOPLIST_KEY_NSCameraUsageDescription = "We need access to your camera to scan recipes.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "We need access to your photos to import recipe images.";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.antigravity.KetoSwaps;
+				PRODUCT_NAME = KetoSwaps;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		8A13E2320191F9159A44DF28 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				CombinesGlslFiles = NO;
+				"ENABLE_HARDENED_RUNTIME[sdk=macosx*]" = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = Info.plist;
+				INFOPLIST_KEY_NSCameraUsageDescription = "We need access to your camera to scan recipes.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "We need access to your photos to import recipe images.";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.antigravity.KetoSwaps;
+				PRODUCT_NAME = KetoSwaps;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		9A91717C66E429F5ECDB2BAF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				CombinesGlslFiles = NO;
+				"ENABLE_HARDENED_RUNTIME[sdk=macosx*]" = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = Info.plist;
+				INFOPLIST_KEY_NSCameraUsageDescription = "We need access to your camera to scan recipes.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "We need access to your photos to import recipe images.";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.antigravity.KetoSwaps;
+				PRODUCT_NAME = KetoSwaps;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		B9E87C5D2BCFB495707809D5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		F3B7639DB25CDA54E8A85AFD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				CombinesGlslFiles = NO;
+				"ENABLE_HARDENED_RUNTIME[sdk=macosx*]" = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = Info.plist;
+				INFOPLIST_KEY_NSCameraUsageDescription = "We need access to your camera to scan recipes.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "We need access to your photos to import recipe images.";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.antigravity.KetoSwaps;
+				PRODUCT_NAME = KetoSwaps;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F432D05EDC79BBF3F9C21C96 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2D70DEE6DAFAEE16CBF0D5FC /* Build configuration list for PBXNativeTarget "KetoSwaps_iOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F3B7639DB25CDA54E8A85AFD /* Debug */,
+				8A13E2320191F9159A44DF28 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		4197694C1BEDF5ED3F8034C1 /* Build configuration list for PBXNativeTarget "KetoSwaps_macOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9A91717C66E429F5ECDB2BAF /* Debug */,
+				46FB7274542C088B5DECBB1A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		9C73922A10E61ABADC1837B8 /* Build configuration list for PBXProject "KetoSwaps" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F432D05EDC79BBF3F9C21C96 /* Debug */,
+				B9E87C5D2BCFB495707809D5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 6AA16BD913A5CDD06E379763 /* Project object */;
+}

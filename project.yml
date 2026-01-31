@@ -1,0 +1,32 @@
+name: KetoSwaps
+options:
+  bundleIdPrefix: com.antigravity
+  deploymentTarget:
+    iOS: "17.0"
+    macOS: "14.0"
+targets:
+  KetoSwaps:
+    type: application
+    platform: [iOS, macOS]
+    sources: [Sources]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.antigravity.KetoSwaps
+        INFOPLIST_KEY_UILaunchScreen_Generation: true
+        ENABLE_USER_SCRIPT_SANDBOXING: false # Often needed for Mac capabilities
+        CODE_SIGN_IDENTITY: "-" 
+        CODE_SIGN_STYLE: Manual
+        CombinesGlslFiles: false 
+        # macOS specific
+        "ENABLE_HARDENED_RUNTIME[sdk=macosx*]": true
+        "INFOPLIST_KEY_NSCameraUsageDescription": "We need access to your camera to scan recipes."
+        "INFOPLIST_KEY_NSPhotoLibraryUsageDescription": "We need access to your photos to import recipe images."
+    info:
+      path: Info.plist
+      properties:
+        CFBundleDisplayName: "KetoConverter"
+        CFBundleShortVersionString: "1.0"
+        CFBundleVersion: "1"
+        UILaunchStoryboardName: "LaunchScreen"
+        NSCameraUsageDescription: "Scan recipes"
+        NSPhotoLibraryUsageDescription: "Import recipe images"
