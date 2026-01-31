@@ -1,0 +1,21 @@
+# Keto Substitution App - Task List
+
+- [x] **Project Setup (Revised)**
+    - [x] Create `/Volumes/Daniel K1/Antigravity/ios-projects/KetoSwaps` directory
+- [x] Initialize Xcode project (SwiftUI, iOS)
+- [x] Configure Git repository SwiftData model
+- [x] **Core Services**
+    - [x] Implement `OCRService` (Vision Framework)
+    - [x] Implement `RecipeParser` (Text -> Struct)
+    - [x] Implement `SubstitutionEngine` (Logic for swapping & scaling)
+- [/] **UI Implementation**
+    - [x] **Import View**: Camera/Gallery/File Picker
+    - [/] **Editor View**: Review parsed ingredients & Adjust errors
+    - [ ] **Recipe Detail**: Scaling controls & Keto Toggle
+    - [ ] **PDF Export**: Generate beautiful PDF
+- [ ] **Polishing**
+    - [ ] App Icons & Launch Screen
+    - [ ] "Premium" Styling (Fonts, Colors)
+- [ ] **Verification**
+    - [ ] Build and run on simulator
+    - [ ] Verify data accuracy
